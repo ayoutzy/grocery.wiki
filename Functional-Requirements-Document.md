@@ -8,7 +8,7 @@
 | 3 | User should be able to shop for groceries | High | None|
 | 4 | User should be able to checkouts with cashier| High | None |
 | 5 | User should be able to redeems coupons with cashier | Low | |
-| 6 | User should be able to complains to manager | Med | |
+| 6 | User should be able to make a complaint to manager | Med | |
 | 7 | User should be able to customize order in bakery | Med | ordering a specialty item from the bakery |
 | 8 | User should be able to customize order with butcher | Med | ordering the exact amount of meat from butcher |
 | 9 | User should be able to make product reviews | Low | |
