@@ -35,5 +35,5 @@
 | 30 | At complaint manager should be able to ignore user complaint | High | Includes #6 |
 | 31 | At customer order Baker should be able to customize decorations | Low | Includes #7 |
 | 32 | At customer order Baker should be able to package order | Low | Includes #7 |
-| 33 | At customer order Butcher should be able to weight order | Low | Includes #7 |
-| 34 | At customer order Butcher should be able to package order | Low | Includes #7 |
+| 33 | At customer order Butcher should be able to weight order | Low | Includes #8 |
+| 34 | At customer order Butcher should be able to package order | Low | Includes #8 |
