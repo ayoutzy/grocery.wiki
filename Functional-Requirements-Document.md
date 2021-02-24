@@ -37,3 +37,4 @@
 | 32 | At customer order Baker should be able to package order | Low | Includes #7 |
 | 33 | At customer order Butcher should be able to weight order | Low | Includes #8 |
 | 34 | At customer order Butcher should be able to package order | Low | Includes #8 |
+| 35 | User should be able to logoff account | High |  |
