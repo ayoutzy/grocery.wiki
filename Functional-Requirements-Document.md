@@ -13,7 +13,7 @@
 | 8 | User should be able to customize order with butcher | Med | ordering the exact amount of meat from butcher |
 | 9 | User should be able to make product reviews | Low | |
 | 10 | Elderly User should be able shop early | Low | subuser special condition |
-| 11 | Minor User should be able to age verified for select products | High | subuser special condition |
+| 11 | Minor User should be able to age verify for select products | High | subuser special condition |
 | 12 | User should be able to check shopping list | Low | Includes #3 |
 | 13 | User should be able to check-off shopping list items | Low | Includes #3 |
 | 14 | User should be able to place item in cart | High | Includes #3 |
@@ -24,17 +24,17 @@
 | 19 | User should be able to pay with debit | High | Extends #16 |
 | 20 | User should be able to write product reviews | Low | Includes #9 |
 | 21 | User should be able to like product reviews | Low | Includes #9 |
-| 22 | At checkout Cashier should be able to scan groceries | High | Includes #4 |
-| 23 | At checkout Cashier should be able to scan coupons | High | Includes #5 |
-| 24 | At checkout Cashier should be able to bag groceries | High | Includes #4 |
-| 25 | At checkout Cashier should be able to load groceries into cart | High | Includes #4 |
-| 26 | Cashier should be able to bag groceries into plastic bags | High | Extends #24 |
-| 27 | Cashier should be able to bag groceries into paper bags | High | Extends #24 |
-| 28 | Cashier should be able to bag groceries into reusable bags | High | Extends #24 |
-| 29 | At complaint manager should be able to resolve user complaint | High | Includes #6 |
-| 30 | At complaint manager should be able to ignore user complaint | High | Includes #6 |
-| 31 | At customer order Baker should be able to customize decorations | Low | Includes #7 |
-| 32 | At customer order Baker should be able to package order | Low | Includes #7 |
-| 33 | At customer order Butcher should be able to weight order | Low | Includes #8 |
-| 34 | At customer order Butcher should be able to package order | Low | Includes #8 |
-| 35 | User should be able to logoff account | High |  |
+| 22 | At checkout Cashier should scan groceries | High | Includes #4 |
+| 23 | At checkout Cashier should scan coupons | High | Includes #5 |
+| 24 | At checkout Cashier should bag groceries | High | Includes #4 |
+| 25 | At checkout Cashier should load groceries into cart | High | Includes #4 |
+| 26 | Cashier should be able to bag groceries use plastic bags | High | Extends #24 |
+| 27 | Cashier should be able to bag groceries use paper bags | High | Extends #24 |
+| 28 | Cashier should be able to bag groceries use reusable bags | High | Extends #24 |
+| 29 | At complaint manager should resolve user complaint | High | Includes #6 |
+| 30 | At complaint manager should ignore user complaint | High | Includes #6 |
+| 31 | At customer order Baker should customize decorations | Low | Includes #7 |
+| 32 | At customer order Baker should package order | Low | Includes #7 |
+| 33 | At customer order Butcher should weight order | Low | Includes #8 |
+| 34 | At customer order Butcher should package order | Low | Includes #8 |
+| 35 | User should logoff account | High |  |
