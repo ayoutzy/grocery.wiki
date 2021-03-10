@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/ayoutzy/grocery/main/pics/Use-Case-1.png" width=25%>
+<img src="https://github.com/ayoutzy/Smapp/blob/main/pics/Smapp-use-case.png" width=25%>
